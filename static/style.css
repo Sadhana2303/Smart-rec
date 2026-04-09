@@ -1,0 +1,139 @@
+body {
+    font-family: 'Segoe UI', sans-serif;
+    margin: 0;
+    background: #0f172a; /* dark navy */
+    color: #e2e8f0;
+}
+
+/* Container */
+.container {
+    width: 40%;
+    margin: 100px auto;
+    padding: 30px;
+    text-align: center;
+}
+
+/* Title */
+.title {
+    text-align: center;
+    margin-top: 20px;
+    color: #f1f5f9;
+}
+
+/* Glass effect (more subtle) */
+.glass {
+    background: rgba(30, 41, 59, 0.6);
+    border-radius: 12px;
+    backdrop-filter: blur(8px);
+    box-shadow: 0 8px 25px rgba(0,0,0,0.3);
+}
+
+/* Options */
+.options label {
+    display: block;
+    margin: 10px;
+    font-size: 15px;
+}
+
+/* Button (professional blue) */
+button {
+    padding: 12px 25px;
+    border: none;
+    border-radius: 8px;
+    background: #2563eb;
+    color: white;
+    font-size: 15px;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+/* Grid */
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 20px;
+    padding: 20px;
+}
+
+/* Cards */
+.card {
+    padding: 20px;
+    border-radius: 12px;
+    background: #1e293b;
+    box-shadow: 0 4px 20px rgba(0,0,0,0.3);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: translateY(-5px);
+}
+
+/* Price */
+.price {
+    font-size: 20px;
+    font-weight: bold;
+    color: #38bdf8;
+}
+
+/* Tag */
+.tag {
+    color: #22c55e;
+    font-size: 14px;
+}
+
+/* Badge */
+.badge {
+    color: #38bdf8;
+    font-weight: bold;
+}
+
+/* Confidence */
+.confidence {
+    margin-top: 10px;
+    font-size: 14px;
+    color: #94a3b8;
+}
+
+/* Back link */
+.back {
+    color: #38bdf8;
+    text-decoration: none;
+    font-size: 16px;
+}
+
+/* Navbar */
+.navbar {
+    background: #020617;
+    padding: 15px 40px;
+    font-size: 18px;
+    font-weight: bold;
+    color: white;
+    box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+}
+
+/* Sections */
+.section {
+    margin: 30px;
+    padding: 20px;
+    background: #1e293b;
+    border-radius: 10px;
+    text-align: center;
+}
+
+/* Filter */
+.filter {
+    text-align: center;
+    margin: 20px;
+}
+
+/* Footer */
+.footer {
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    color: #94a3b8;
+}

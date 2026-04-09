@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Results</title>
+    <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<!-- Navbar -->
+<div class="navbar">
+    🧠 SmartRec
+</div>
+
+<h1 class="title">🔥 Your Smart Recommendations</h1>
+
+<!-- Filter -->
+<div class="filter">
+    <label>Sort by:</label>
+    <select>
+        <option>Best Match</option>
+        <option>Price Low to High</option>
+        <option>Price High to Low</option>
+    </select>
+</div>
+
+<div class="grid">
+    {% for item in recs %}
+    <div class="card glass">
+        <h2>{{ item.name }}</h2>
+        <p class="price">₹{{ item.price }}</p>
+        <p class="tag">{{ item.pricing_note }}</p>
+
+        <p><b>Why:</b> {{ item.reason }}</p>
+        <p><b>Cross Sell:</b> {{ item.cross_sell }}</p>
+
+        <p class="confidence">🧠 {{ item.confidence }}% match</p>
+        <p class="badge">AI Recommended</p>
+    </div>
+    {% endfor %}
+</div>
+
+<!-- Recently Viewed -->
+<div class="section">
+    <h3>🕒 Recently Viewed</h3>
+    <p>Wireless Headphones • Smart Watch</p>
+</div>
+
+<div style="text-align:center; margin-top:20px;">
+    <a href="/" class="back">⬅ Back</a>
+</div>
+
+<!-- Footer -->
+<div class="footer">
+    © 2026 SmartRec | AI Recommendation System
+</div>
+
+</body>
+</html>

@@ -1,0 +1,11 @@
+[
+  {"id": 1, "name": "Wireless Headphones", "category": "electronics", "price": 2000, "tags": ["music", "gaming"]},
+  {"id": 2, "name": "Running Shoes", "category": "sports", "price": 1500, "tags": ["fitness"]},
+  {"id": 3, "name": "Smart Watch", "category": "electronics", "price": 3000, "tags": ["fitness"]},
+  {"id": 4, "name": "T-Shirt", "category": "fashion", "price": 500, "tags": ["casual"]},
+
+  {"id": 5, "name": "Bluetooth Speaker", "category": "electronics", "price": 1800, "tags": ["music"]},
+  {"id": 6, "name": "Football", "category": "sports", "price": 800, "tags": ["outdoor"]},
+  {"id": 7, "name": "Jeans", "category": "fashion", "price": 1200, "tags": ["casual"]},
+  {"id": 8, "name": "Laptop", "category": "electronics", "price": 50000, "tags": ["work", "gaming"]}
+]
